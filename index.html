@@ -16026,3 +16026,11 @@ button{transition:transform .12s,filter .12s}button:active{transform:scale(.93);
 })();
 </script>
 <script>cfg.fx="lite"</script>
+
+<style id="uifix">
+html body #bm>button{font-size:9.5px!important;line-height:1.1!important;padding:0 1px!important}
+html body #tm{transform:translateX(-50%) scale(.82)!important}
+html body #bm>#tgb{position:relative!important;inset:auto!important;transform:none!important}html body #tgb>i{left:auto!important;right:4px!important;top:4px!important}
+html body.uiplay .uiver{display:none!important}
+</style>
+<script>setInterval(()=>{for(const d of document.querySelectorAll("body>div"))if(/^Версія /.test(d.textContent))d.classList.add("uiver");document.body.classList.toggle("uiplay",!document.getElementById("in"))},800)</script>
